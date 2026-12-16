@@ -1,0 +1,44 @@
+Vael: The Long Dusk and Vael Tabletop
+Copyright (c) 2026 Brian Bevier. All rights reserved.
+
+This licence covers the Vael Tabletop app and everything that comes with it: the
+program code, the Player's Rulebook, the GM's Guide, the bestiary and all other
+rules text, the setting of Vael, its names, maps and lore, and the 3D models,
+pictures, music and sounds made for Vael (together, "Vael").
+
+WHAT YOU MAY DO
+1. Install and run Vael Tabletop on your own computers.
+2. Use it to run and play games of Vael with your friends, at no charge to them.
+3. Make characters, maps, encounters and adventures with it for your own games.
+   What you make is yours, but it may not include copies of Vael's own text or art.
+
+WHAT YOU MAY NOT DO without written permission from the copyright holder
+1. Copy, publish, share or sell the rulebooks, the bestiary or any other rules
+   text, in whole or in part, in any form (including as text, PDF, images or data
+   pulled out of the app).
+2. Copy, extract, share or reuse the 3D models, pictures, music or sounds, in
+   Vael or in any other game, app or product.
+3. Share, upload, sell or give away the installer or the installed app, except
+   by pointing people to the official download page.
+4. Change, decompile, unpack or reverse engineer the app, or run a changed copy,
+   except where the law where you live allows it in spite of this licence.
+5. Use the name "Vael" or "Vael Tabletop" for another product, or suggest that
+   something is official Vael material when it isn't.
+6. Charge people to join games run with Vael Tabletop.
+
+OTHER PEOPLE'S WORK
+Vael Tabletop also contains free software and free art made by others, each
+under its own licence (for example Poly Haven textures and KayKit models, both
+CC0, and open source libraries under the MIT and similar licences). Those parts
+stay under their own licences, which this licence does not change.
+
+NO WARRANTY
+Vael Tabletop is given as it is, without any warranty. The copyright holder is
+not liable for any loss or damage that comes from using it, to the extent the
+law allows.
+
+ENDING
+This licence ends by itself if you break it. When it ends, you must stop using
+Vael Tabletop and delete your copies.
+
+Official downloads: https://github.com/bbevier/vael-releases/releases
