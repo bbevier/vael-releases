@@ -29,8 +29,22 @@ WHAT YOU MAY NOT DO without written permission from the copyright holder
 OTHER PEOPLE'S WORK
 Vael Tabletop also contains free software and free art made by others, each
 under its own licence (for example Poly Haven textures and KayKit models, both
-CC0, and open source libraries under the MIT and similar licences). Those parts
-stay under their own licences, which this licence does not change.
+CC0, Cloudflare's cloudflared under the Apache License 2.0, and open source
+libraries under the MIT and similar licences). Those parts stay under their own
+licences, which this licence does not change. Their notices are in the app under
+Settings, About, "Credits & licences".
+
+YOUR TABLE
+The table runs on the GM's own computer. The GM and players are responsible for
+what they share and play there (chat, pictures, handouts, music links and
+anything else), and for having the right to share it.
+
+PRIVACY
+The copyright holder collects no data from Vael Tabletop: no accounts, no
+tracking. Invite links reach the GM's computer through Cloudflare's tunnel
+service. If the GM turns on the AI helper, requests and the table details they
+need go to Anthropic under the GM's own API key and Anthropic's terms. Music
+links are played from the site they point to.
 
 NO WARRANTY
 Vael Tabletop is given as it is, without any warranty. The copyright holder is
